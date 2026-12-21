@@ -1,0 +1,33 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node and test artifacts
+node_modules/
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Local-first user data and exports (never commit dream notes or favorites)
+*.local.json
+exports/
+favorites.json
+dream-journal.*
+
+# Build and temporary files
+dist/
+build/
+.cache/
+*.tmp
+*.log
+.env
+.env.*
+!.env.example
